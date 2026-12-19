@@ -1,1 +1,1 @@
-console.log("Hellow Wolrd")
+alert("uh-oh!")
